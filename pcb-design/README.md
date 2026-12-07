@@ -12,7 +12,7 @@ and the acceptance thresholds removed: those live in each project's
 | skill | use it for |
 |---|---|
 | `sim-loop` | solver in the loop: run contract, validation gates, optimizer discipline, anti-overfit, tolerance Monte Carlo |
-| `pcb-design` | the board: parametric geometry to KiCad, fab profiles, stackup and impedance, finishes, round-trip gate, pre-order checklist |
+| `pcb-design` | the board: parametric geometry to KiCad, fab profiles, stackup and impedance, finishes, round-trip gate, pre-order checklist, product hardware rules |
 | `rf-frontend` | the chain: noise budget and G/T, frequency plan, images and products, polarization and arrays, rejection budgets |
 
 `sim-loop` is domain-neutral. It applies to FDTD, SPICE, FEM or any search over

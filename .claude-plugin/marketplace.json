@@ -225,7 +225,7 @@
       "name": "pcb-design",
       "source": "./pcb-design",
       "description": "Hardware design for boards whose copper is part of the circuit: parametric geometry to KiCad with a round-trip gate, fab profiles and tolerances, stackup/impedance/finish rules, RF chain arithmetic (noise budget, G/T, frequency plan, polarization), and the simulation-loop discipline that makes every reported number trace to a stored run. Ships four read-only reviewer agents and a project scaffolder.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Mykola Pavlov",
         "email": "me@nikolaypavlov.com"

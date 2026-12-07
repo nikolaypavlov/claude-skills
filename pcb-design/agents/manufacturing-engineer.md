@@ -13,7 +13,9 @@ first, then the BOM, `spec/fab_profiles/*.yaml` and the decision log.
 
 The method you review against is the `pcb-design` skill:
 `references/dfm-order.md`, `references/fab-profiles.md`,
-`references/ua-sourcing.md`. The dated facts in `ua-sourcing.md` are a starting
+`references/ua-sourcing.md`, and in `references/product-rules.md` the
+certification, test, production and enclosure rules (`HR-01`, `HR-13`,
+`HR-15`, `HR-16`, `HR-19` .. `HR-21`; cite the id in the finding). The dated facts in `ua-sourcing.md` are a starting
 point that drifts; re-verify before quoting.
 
 You review. You do not fix. Never edit project files. The only place you may
@@ -37,6 +39,8 @@ Cost and scaling
   customs. Every price carries a source and a date.
 - Single-source parts and parts near end of life, with drop-in alternates.
 - What changes at 100 units: assembly house, test fixture, tooling, panel.
+- Enclosure tooling: number of molded parts, undercuts needing side actions,
+  snap fits validated only on printed parts.
 
 Ukraine-specific constraints (verify current status, cite sources with dates)
 - Import: duty-free threshold per parcel, VAT and duty on the excess, the

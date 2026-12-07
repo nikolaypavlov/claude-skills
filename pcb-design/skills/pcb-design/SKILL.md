@@ -103,6 +103,15 @@ Details and the three starting profiles: `references/fab-profiles.md`.
 `references/stackup-impedance.md` has the numbers, the models and their
 validity limits.
 
+## Product rules
+
+When the board ships inside a product, `references/product-rules.md` lists 21
+rules with ids (`HR-01` .. `HR-21`): input, ESD and battery protection, DC
+bias on ceramics, quiescent current, gate state at reset, ground plane and
+connector placement, pre-certified radios and antenna keepouts, test points,
+debug port lock, the update path and default passwords, and molded enclosure
+parts. Reviewers cite the ids in findings.
+
 ## Before ordering
 
 Work through `references/dfm-order.md`. The gate is not "DRC passes": it is
@@ -139,3 +148,5 @@ raised the finding.
 - `references/dfm-order.md` - pre-order checklist, cost at 1/10/100, what
   changes at volume.
 - `references/ua-sourcing.md` - building and ordering from Ukraine.
+- `references/product-rules.md` - 21 product hardware rules (`HR-nn`):
+  protection, power, layout and EMC, radio, test, firmware hooks, enclosure.
