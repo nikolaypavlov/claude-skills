@@ -4,7 +4,6 @@
 
 A curated marketplace of Claude Code plugins for AI/ML engineering workflows. Contains:
 
-- **NeMo Builder** (`nemo-builder/`) -- NVIDIA NeMo 2.0 framework skill for AI development lifecycle (data prep, training, deployment). Documentation-only skill with reference guides and Python examples.
 - **Jira Manager** (`jira-manager/`) -- Jira ticket generation and Server API integration, plus Confluence Server / Data Center page read/search/create/update. Hybrid skill with both text generation templates and Python API tools.
 - **ACLI Manager** (`acli-manager/`) -- Atlassian CLI (acli) skill for managing Jira Cloud and Confluence Cloud from the command line. Documentation-only skill with command reference and workflow guides.
 - **Python Dev** (`hooks/`) -- PreToolUse pre-commit hook: ruff (lint, format, import sort) + ty (type check) for Python, yamllint for YAML. Runs on staged files before `git commit`.
@@ -333,7 +332,7 @@ This repository is a Claude Code plugin. When creating or modifying skills, comm
 - Each plugin owns its own test suite where the language supports it:
   - Rust plugins: `cargo test` (icloud-mcp, monobank-mcp)
   - Python `uv` plugins: `uv run pytest -q` (privat24-skill, personal-finance; jira-manager has a `tests/` dir but most of its testing is manual via example scripts)
-  - Documentation-only skills (nemo-builder, acli-manager, pdf-design-system, ste-writing, pcb-design) have no test suite; for those, the checks are structural (see `docs/pre-publish-checklist.md`)
+  - Documentation-only skills (acli-manager, pdf-design-system, ste-writing, pcb-design) have no test suite; for those, the checks are structural (see `docs/pre-publish-checklist.md`)
 
 ### Developer gotchas
 

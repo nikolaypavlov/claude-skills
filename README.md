@@ -4,21 +4,6 @@ A curated marketplace of Claude Code plugins for AI/ML engineering workflows.
 
 ## Available Plugins
 
-### NeMo Builder
-
-Comprehensive skill for building AI solutions using NVIDIA NeMo 2.0 framework.
-
-**Features:**
-- Complete AI development lifecycle (data preparation → training → deployment)
-- Support for all 8 NeMo libraries (Core, Run, Curator, AutoModel, RL, Eval, Export/Deploy, Megatron Bridge)
-- Pre-training, fine-tuning, and PEFT (LoRA, P-tuning)
-- Post-training with RLHF (GRPO, DPO)
-- Production deployment with NIM, TensorRT-LLM, vLLM
-- Speech AI tools (Forced Aligner, Data Explorer, CTC-Segmentation)
-- Distributed training across multi-GPU and multi-node clusters
-
-[View Documentation](./nemo-builder/README.md)
-
 ### Jira Manager
 
 Generate structured Jira tickets and integrate with Jira Server API for seamless issue management.
@@ -185,9 +170,6 @@ Hardware design for boards whose copper is part of the circuit: RF and microwave
 ### Install Plugins
 
 ```bash
-# Install NeMo Builder
-/plugin install nemo-builder@ai-engineering-skills
-
 # Install Jira Manager
 /plugin install jira-manager@ai-engineering-skills
 
@@ -229,8 +211,6 @@ Hardware design for boards whose copper is part of the circuit: RF and microwave
 
 Once installed, plugins are automatically available in Claude Code.
 
-**NeMo Builder**: Start conversations about NeMo-related tasks (training, fine-tuning, deployment) and the skill will activate automatically.
-
 **Jira Manager**: Ask to create, search, or update Jira tickets. The skill provides both text generation and direct API integration modes.
 
 **Python Dev**: Runs automatically before `git commit` on staged `.py` and `.yaml`/`.yml` files. Blocks commit if issues remain after auto-fix.
@@ -260,10 +240,6 @@ claude-skills/
 ├── hooks/                        # Python Dev plugin
 │   ├── hooks.json                # Hook configuration (PreToolUse)
 │   └── pre-commit.sh             # Pre-commit: ruff + ty + yamllint
-├── nemo-builder/                 # NeMo Builder plugin
-│   ├── SKILL.md                  # Main skill file
-│   ├── references/               # Detailed guides
-│   └── examples/                 # Code examples
 ├── jira-manager/                 # Jira Manager plugin
 │   ├── SKILL.md                  # Main skill file
 │   ├── pyproject.toml            # Python dependencies
